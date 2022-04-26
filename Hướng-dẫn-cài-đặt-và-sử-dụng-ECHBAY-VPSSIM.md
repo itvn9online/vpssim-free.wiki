@@ -2,21 +2,12 @@ VPSSIM là tên gọi tắt của VPS SIMPLE – một tiện ích tự động 
 
 VPSSIM được tích hợp rất nhiều chức năng thể hiện bằng những menu thân thiện và dễ hiểu, giúp bạn tiết kiệm rất nhiều thời gian và công sức khi sử dụng VPS. Với số lượng chức năng đủ để bạn không cần biết một dòng lệnh nào cũng có thể làm chủ VPS một cách dễ dàng nhất. Có thể nói chỉ cần sử dụng thành thạo VPSSIM, bạn đã là một “pro” về quản lý server.
 
-vpssim menu - Trang chủ
-
- 
-
 Hiện tại VPSSIM được nhiều công ty liên quan tới các dịch vụ website, hosting và VPS tại Việt Nam tin dùng cũng như giới thiệu nó tới các khách hàng.  Nếu chưa biết VPSSIM sử dụng như thế nào, bạn hãy build 1 VPS, cài đăt và dùng thử. Mình tin là sau khi trải nghiệm xong, bạn sẽ muốn sử dụng VPSSIM làm trình quản lý VPS của mình.
 
-Lệnh Cài Đặt VPSSIM Trên Centos 6 & 7
-VietNamese Version:
+Lệnh Cài Đặt ECHBAY-VPSSIM Trên Centos 6 & 7 & 8:
 
-curl http://get.vpssim.vn -o vpssim && sh vpssim
-EngLish Version:
+`bash <( curl -k https://raw.githubusercontent.com/itvn9online/vpssim-free/master/install )`
 
-curl http://get.vpssim.com -o vpssim && sh vpssim
-Hướng dẫn cài đặt VPSSIM (Tiếng Việt)
-How To Setup VPSSIM (LEMP Stack) (English)
 Chức Năng, Tiện Ích Và Tối Ưu VPS Của VPSSIM
 + Cho bạn lựa chọn cài đặt Nginx stable hoặc mainline version .  Nếu bạn chọn mainline version, trong quá trình cài đặt nếu gặp lỗi VPSSIM sẽ tự động chuyển về cài đặt Nginx stable version cho server. Nếu server cài đặt Nginx mainline version, VPSSIM sẽ thông báo khi nginx có update và bạn có thể dùng chức năng update Nginx để cập nhật Nginx dễ dàng nhất.
 
