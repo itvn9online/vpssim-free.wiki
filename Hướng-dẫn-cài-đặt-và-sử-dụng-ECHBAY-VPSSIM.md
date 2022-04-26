@@ -4,7 +4,7 @@ VPSSIM được tích hợp rất nhiều chức năng thể hiện bằng nhữ
 
 Hiện tại VPSSIM được nhiều công ty liên quan tới các dịch vụ website, hosting và VPS tại Việt Nam tin dùng cũng như giới thiệu nó tới các khách hàng.  Nếu chưa biết VPSSIM sử dụng như thế nào, bạn hãy build 1 VPS, cài đăt và dùng thử. Mình tin là sau khi trải nghiệm xong, bạn sẽ muốn sử dụng VPSSIM làm trình quản lý VPS của mình.
 
-Lệnh Cài Đặt ECHBAY-VPSSIM Trên Centos 6 & 7 & 8:
+### Lệnh Cài Đặt ECHBAY-VPSSIM Trên Centos 6 & 7 & 8:
 
 `bash <( curl -k https://raw.githubusercontent.com/itvn9online/vpssim-free/master/install )`
 
