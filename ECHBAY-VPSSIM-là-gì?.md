@@ -1,4 +1,4 @@
-VPSSIM là tên gọi tắt của VPS SIMPLE – một tiện ích tự động cài đặt và tối ưu Nginx – PHP – MariaDB (LEMP) cho Centos VPS. Còn `ECHBAY-VPSSIM` là phiên bản được tiếp tục phát triển bởi echbay.com kể từ khi VPSSIM ngừng phát triển không rõ nguyên nhân.
+VPSSIM là tên gọi tắt của VPS SIMPLE – một tiện ích tự động cài đặt và tối ưu Nginx – PHP – MariaDB (LEMP) cho Centos VPS. Còn `ECHBAY-VPSSIM` là phiên bản được tiếp tục phát triển bởi `echbay.com` kể từ khi VPSSIM ngừng phát triển không rõ nguyên nhân.
 
 Không như những control panel được biết bằng ngôn ngữ PHP chạy trên trình duyệt, ECHBAY-VPSSIM chỉ chạy trên SSH và không chạy ngầm nên không hề tiêu thụ tài nguyên VPS khi không sử dụng. Chính điều này giúp VPS của bạn có thể dành hết công suất để phục vụ các service liên quan tới việc vận hành website.
 
